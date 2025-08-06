@@ -1,0 +1,15 @@
+create table if not exists mutli_ansi_content_certificate(
+ansi_id Integer not null,
+cert_file_name varchar(255) null,
+cert_file_type varchar(255) null,
+cert_path varchar(255) null,
+alias varchar(255) null,
+pass_code varchar(255) null,
+trustore varchar(255) null,
+trustore_pass varchar(255) null,
+cert_key varchar(255) null,
+cert_key_alias varchar(255) null,
+creation_date varchar(255) null,
+modified_date varchar(255) null,
+entity_state varchar(255) null,
+constraint mutli_ansi_content_certificate_pk primary key(ansi_id));
